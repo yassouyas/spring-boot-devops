@@ -11,7 +11,7 @@ pipeline {
     stages {
         stage('Git') {
             steps {
-                git branch: 'main', url: 'https://github.com/TON-COMPTE/spring-boot-devops.git'
+                git branch: 'main', url: 'https://github.com/yassouyas/spring-boot-devops.git'
             }
         }
         stage('Build & Test Maven') {
